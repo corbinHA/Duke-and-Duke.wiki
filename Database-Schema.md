@@ -4,7 +4,7 @@
 |`id`|integer|not null, primary key|
 |`full_name`|string(50)|not null|
 |`username`|string(50)|not null, unique, indexed|
-|`hashedPassword`|string.binary|not null|
+|`hashed_password`|string.binary|not null|
 |`email`|string(100)|not null, unique, indexed|
 |`balance`|numeric(7, 2)|not null|
 
